@@ -1,0 +1,15 @@
+/Users/daratarasevic/RiderProjects/Week10/Week10/bin/Debug/net10.0/Week10
+/Users/daratarasevic/RiderProjects/Week10/Week10/bin/Debug/net10.0/Week10.deps.json
+/Users/daratarasevic/RiderProjects/Week10/Week10/bin/Debug/net10.0/Week10.runtimeconfig.json
+/Users/daratarasevic/RiderProjects/Week10/Week10/bin/Debug/net10.0/Week10.dll
+/Users/daratarasevic/RiderProjects/Week10/Week10/bin/Debug/net10.0/Week10.pdb
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.GeneratedMSBuildEditorConfig.editorconfig
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.AssemblyInfoInputs.cache
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.AssemblyInfo.cs
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.csproj.CoreCompileInputs.cache
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.sourcelink.json
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.dll
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/refint/Week10.dll
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.pdb
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/Week10.genruntimeconfig.cache
+/Users/daratarasevic/RiderProjects/Week10/Week10/obj/Debug/net10.0/ref/Week10.dll
